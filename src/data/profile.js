@@ -1,0 +1,50 @@
+export const PROFILE = {
+  name: 'Harikrishna Solla',
+  role: 'Software Developer',
+  status: 'Open for Software Roles',
+  email: 'sollahari315@gmail.com',
+  phone: '+91-8179341934',
+  location: 'Pune, Maharashtra, India',
+  educationSummary: 'B.Tech CSE (8.98 CGPA)',
+  leadershipSummary: 'Hackathon Organizer (200+ Attendees)',
+  resumes: {
+    frontend: {
+      id: 'frontend',
+      label: 'Frontend Resume',
+      roleTitle: 'Frontend Developer',
+      path: '/assets/H_resume_frontend.pdf',
+      downloadName: 'Harikrishna_Solla_Frontend_Resume.pdf',
+    },
+    fullstack: {
+      id: 'fullstack',
+      label: 'Full-Stack Resume',
+      roleTitle: 'Software Developer (Full-Stack)',
+      path: '/assets/H_resume_fullstack.pdf',
+      downloadName: 'Harikrishna_Solla_FullStack_Resume.pdf',
+    },
+  },
+  profileImage: '/assets/profile-photo.jpg',
+  heroDescription:
+    'Detail-oriented Software Developer with hands-on experience in full SDLC, multi-tier architectures, MERN stack, and Django.',
+  typedPhrases: [
+    'Clean & Modern Interfaces.',
+    'MERN Stack Applications.',
+    'Django Web Applications.',
+    'Java Full-Stack Applications.',
+  ],
+  socials: [
+    { label: 'GitHub', href: 'https://github.com/Harisolla', icon: 'bi bi-github', external: true },
+    { label: 'LinkedIn', href: 'https://linkedin.com/in/harikrishna-solla', icon: 'bi bi-linkedin', external: true },
+    { label: 'Email', href: 'mailto:sollahari315@gmail.com', icon: 'bi bi-envelope', external: false },
+    { label: 'Twitter / X', href: 'https://x.com/Arivs296440', icon: 'bi bi-twitter-x', external: true },
+  ],
+  navLinks: [
+    { id: 'hero', label: 'Home', icon: 'bi bi-house' },
+    { id: 'about', label: 'About', icon: 'bi bi-person' },
+    { id: 'skills', label: 'Skills', icon: 'bi bi-cpu' },
+    { id: 'experience', label: 'Experience', icon: 'bi bi-briefcase' },
+    { id: 'education', label: 'Education', icon: 'bi bi-mortarboard' },
+    { id: 'projects', label: 'Projects', icon: 'bi bi-box' },
+    { id: 'contact', label: 'Contact', icon: 'bi bi-envelope-paper' },
+  ],
+};

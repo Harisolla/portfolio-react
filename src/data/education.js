@@ -1,0 +1,32 @@
+export const EDUCATION = [
+  {
+    id: 'btech',
+    period: '2022 – May 2026',
+    level: 'Graduate',
+    icon: 'bi bi-mortarboard-fill',
+    degree: 'B.Tech in Computer Science and Engineering',
+    institution: 'RGUKT, Srikakulam',
+    score: 'CGPA: 8.98 / 10.0',
+    percent: 89.8,
+  },
+  {
+    id: 'puc',
+    period: '2020 – 2022',
+    level: 'Pre-University',
+    icon: 'bi bi-book-half',
+    degree: 'PUC (MPC Equivalent)',
+    institution: 'RGUKT, Srikakulam',
+    score: 'CGPA: 9.71 / 10.0',
+    percent: 97.1,
+  },
+  {
+    id: 'class-x',
+    period: '2019 – 2020',
+    level: 'Secondary',
+    icon: 'bi bi-award-fill',
+    degree: 'Class X (Secondary Education)',
+    institution: 'Narayana E-techno School, Palasa',
+    score: 'CGPA: 10.0 / 10.0',
+    percent: 100,
+  },
+];
